@@ -6,4 +6,9 @@ This is a oneline prompt inspired by [lean](https://github.com/miekg/lean). It u
 
 You can check the source [here](https://github.com/yardnsm/dotfiles/blob/master/zsh/prompt/init.zsh).
 
+- **Font:** Iosevka term
+- **Colorscheme:** Base16 Default Dark
+
 ![](https://user-images.githubusercontent.com/11786506/47609020-06b3aa00-da40-11e8-9c67-6f8c7333f327.png)
+
+---
