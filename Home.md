@@ -6,8 +6,8 @@ The documentation for this project is available in the [README](https://github.c
 
 ### More blocks!
 
-Made a cool block for blox? Share it with other people in our [External blocks]() page!
+Made a cool block for blox? Share it with other people in our [External blocks](https://github.com/yardnsm/blox-zsh-theme/wiki/External-blocks) page!
 
 ### User configurations
 
-Using `blox` with a custom config? Share it in our [User configurations]() page!
+Using `blox` with a custom config? Share it in our [User configurations](https://github.com/yardnsm/blox-zsh-theme/wiki//User-configurations) page!
