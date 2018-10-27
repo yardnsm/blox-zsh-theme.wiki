@@ -1,8 +1,8 @@
-
+This page contains a list of unofficial custom blocks.
 
 ### Indication for Vi mode
 
-Create by [yardnsm](https://github.com/yardnsm).
+Created by [yardnsm](https://github.com/yardnsm).
 
 ```zsh
 # ---------------------------------------------
