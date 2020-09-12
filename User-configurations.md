@@ -4,7 +4,7 @@ Created by [yardnsm](https://github.com/yardnsm).
 
 This is a oneline prompt inspired by [lean](https://github.com/miekg/lean). It uses all of blox's built-in blocks, and the Vi indication mode block. It also features an async git prompt, and custom settings for SSH sessions.
 
-You can check the source [here](https://github.com/yardnsm/dotfiles/blob/master/zsh/prompt/init.zsh).
+You can check the source [here](https://github.com/yardnsm/.config/blob/053dc7baaf/zsh/prompt/init.zsh).
 
 - **Font:** Iosevka term
 - **Colorscheme:** Base16 Default Dark
